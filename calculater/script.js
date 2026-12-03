@@ -19,7 +19,7 @@ function mul(){
 function div(){
     let a = parseFloat(document.getElementById("number1").value);
     let b = parseFloat(document.getElementById("number2").value);
-    let Divide=a/b;
+    let Divide=Number((a/b).toFixed(3));
     document.getElementById("Divide").innerHTML = "Divide="+Divide;
 }
 function mode(){

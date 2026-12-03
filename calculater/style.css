@@ -9,13 +9,12 @@ main{
     display: flex;
     flex-direction: column;
     align-items: center;
-height: 200vh;
+height: 96vh;
 width: 200vh;
 }
 .button{
     display: flex;
     flex-direction: column;
-    height: 100%;
     width: 18%;
 }
 input{
@@ -26,4 +25,11 @@ input{
 button{
     background-color: #334155;
     color: #f8fafc;
+}
+.answers{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1e293b;
+    color: #f8fafc;
+    width: 18%;
 }
