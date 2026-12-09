@@ -27,8 +27,6 @@ button{
     color: #f8fafc;
 }
 .answers{
-    display: flex;
-    justify-content: space-between;
     background-color: #1e293b;
     color: #f8fafc;
     width: 18%;
